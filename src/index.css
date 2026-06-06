@@ -1,0 +1,75 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins";
+    list-style: none;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: black;
+    color: aliceblue;
+}
+
+.card-container{
+    background-color: grey;
+    padding: 24px 30px;
+    border-radius: 8px;
+    width: 500px;
+
+}
+
+.card-container .header{
+    margin-bottom: 20px;
+}
+
+.card-container .header h1{
+    font-size: 24px;
+}
+
+.card-container .header p{
+    font-size: 17px;
+    letter-spacing: 1px;
+    color: black;
+    margin-left:  4px; ;
+}
+
+.question {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.card-container .question li{
+    background-color: #6D7F91;
+    padding: 16px;
+    border-radius: 10px;
+    cursor: pointer;
+    /* border-color: black;  */
+    
+}
+
+button{
+   margin-top: 20px;
+   padding: 15px 24px;
+   border-color: black;
+   border-radius: 5px ;
+   background-color: grey;
+   cursor: pointer;
+}
+
+.correct {
+    border: 1px solid #17cd17;
+    color: #17cd17;
+}
+.incorrect {
+    border: 1px solid #ff4400;
+    color: #ff4400;
+}
